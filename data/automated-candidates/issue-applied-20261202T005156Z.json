@@ -1,0 +1,23 @@
+{
+  "applied": [
+    {
+      "candidate_id": "anthropic-s-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-t",
+      "created_breach_id": "anthropic-s-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-t",
+      "source": "https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html"
+    }
+  ],
+  "created_companies": [],
+  "original_candidates": [
+    {
+      "type": "rss_candidate",
+      "suggested_id": "anthropic-s-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-t",
+      "title": "Anthropic’s AI-driven cryptography breakthrough puts enterprise crypto-agility to the test",
+      "source_url": "https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html",
+      "feed": "https://www.csoonline.com/feed/",
+      "matched_keywords": [
+        "Coinbase"
+      ],
+      "discovered_at": "2026-12-02T00:51:43.531714+00:00"
+    }
+  ]
+}

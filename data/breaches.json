@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-11-27",
+  "last_updated": "2026-12-02",
   "breaches": [
     {
       "id": "au10tix-2024-credential-exposure",
@@ -2805,6 +2805,25 @@
       "verification_type": "unverified_automated",
       "added_by": "automated-pipeline",
       "discovered_at": "2026-11-27T15:56:11.868960+00:00"
+    },
+    {
+      "id": "anthropic-s-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-t",
+      "title": "Anthropic’s AI-driven cryptography breakthrough puts enterprise crypto-agility to the test",
+      "date": "2026-12-02",
+      "companies": [
+        "coinbase"
+      ],
+      "data_types": [],
+      "severity": "unverified",
+      "summary": "Automatically discovered candidate pending human verification: Anthropic’s AI-driven cryptography breakthrough puts enterprise crypto-agility to the test",
+      "details": "This entry was discovered by the automated pipeline via https://www.csoonline.com/feed/ and matched the keyword(s) Coinbase. It has not been independently verified and should be checked against the source link before being treated as a confirmed breach.",
+      "sources": [
+        "https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html"
+      ],
+      "affected_regions": [],
+      "verification_type": "unverified_automated",
+      "added_by": "automated-pipeline",
+      "discovered_at": "2026-12-02T00:51:43.531714+00:00"
     }
   ]
 }
