@@ -1,0 +1,23 @@
+{
+  "applied": [
+    {
+      "candidate_id": "transunion-listed-by-n0n-ransomware-group",
+      "created_breach_id": "transunion-listed-by-n0n-ransomware-group",
+      "source": "https://recentbreaches.com/breach/transunion-n0n-2026-12"
+    }
+  ],
+  "created_companies": [],
+  "original_candidates": [
+    {
+      "type": "api_candidate",
+      "suggested_id": "transunion-listed-by-n0n-ransomware-group",
+      "title": "TransUnion Listed by N0n Ransomware Group",
+      "source_url": "https://recentbreaches.com/breach/transunion-n0n-2026-12",
+      "feed": "https://recentbreaches.com/api/breaches",
+      "matched_keywords": [
+        "TransUnion"
+      ],
+      "discovered_at": "2026-12-03T06:00:16.023558+00:00"
+    }
+  ]
+}
