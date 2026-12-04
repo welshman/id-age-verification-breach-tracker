@@ -1,0 +1,23 @@
+{
+  "applied": [
+    {
+      "candidate_id": "patches-take-weeks-here-s-what-to-do-until-then",
+      "created_breach_id": "patches-take-weeks-here-s-what-to-do-until-then",
+      "source": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html"
+    }
+  ],
+  "created_companies": [],
+  "original_candidates": [
+    {
+      "type": "rss_candidate",
+      "suggested_id": "patches-take-weeks-here-s-what-to-do-until-then",
+      "title": "Patches Take Weeks, Here's What to Do Until Then",
+      "source_url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+      "feed": "https://feeds.feedburner.com/TheHackersNews",
+      "matched_keywords": [
+        "Verizon"
+      ],
+      "discovered_at": "2026-12-04T06:40:44.189993+00:00"
+    }
+  ]
+}

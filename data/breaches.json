@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "breaches": [
     {
       "id": "au10tix-2024-credential-exposure",
@@ -2843,6 +2843,25 @@
       "verification_type": "unverified_automated",
       "added_by": "automated-pipeline",
       "discovered_at": "2026-12-03T06:00:16.023558+00:00"
+    },
+    {
+      "id": "patches-take-weeks-here-s-what-to-do-until-then",
+      "title": "Patches Take Weeks, Here's What to Do Until Then",
+      "date": "2026-12-04",
+      "companies": [
+        "verizon"
+      ],
+      "data_types": [],
+      "severity": "unverified",
+      "summary": "Automatically discovered candidate pending human verification: Patches Take Weeks, Here's What to Do Until Then",
+      "details": "This entry was discovered by the automated pipeline via https://feeds.feedburner.com/TheHackersNews and matched the keyword(s) Verizon. It has not been independently verified and should be checked against the source link before being treated as a confirmed breach.",
+      "sources": [
+        "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html"
+      ],
+      "affected_regions": [],
+      "verification_type": "unverified_automated",
+      "added_by": "automated-pipeline",
+      "discovered_at": "2026-12-04T06:40:44.189993+00:00"
     }
   ]
 }
