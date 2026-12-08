@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-08",
   "breaches": [
     {
       "id": "au10tix-2024-credential-exposure",
@@ -2862,6 +2862,65 @@
       "verification_type": "unverified_automated",
       "added_by": "automated-pipeline",
       "discovered_at": "2026-12-04T06:40:44.189993+00:00"
+    },
+    {
+      "id": "cso-awards-2027-winners-celebrating-world-class-security-strategies",
+      "title": "CSO Awards 2027 winners: Celebrating world-class security strategies",
+      "date": "2026-12-08",
+      "companies": [
+        "id-me",
+        "verizon"
+      ],
+      "data_types": [],
+      "severity": "unverified",
+      "summary": "Automatically discovered candidate pending human verification: CSO Awards 2027 winners: Celebrating world-class security strategies",
+      "details": "This entry was discovered by the automated pipeline via https://www.csoonline.com/feed/ and matched the keyword(s) ID.me, Verizon. It has not been independently verified and should be checked against the source link before being treated as a confirmed breach.",
+      "sources": [
+        "https://www.csoonline.com/article/570667/cso-awards-showcase-world-class-security-strategies.html"
+      ],
+      "affected_regions": [],
+      "verification_type": "unverified_automated",
+      "added_by": "automated-pipeline",
+      "discovered_at": "2026-12-08T17:30:47.400626+00:00"
+    },
+    {
+      "id": "announcing-the-2027-cso-hall-of-fame-honorees",
+      "title": "Announcing the 2027 CSO Hall of Fame honorees",
+      "date": "2026-12-08",
+      "companies": [
+        "equifax",
+        "verizon"
+      ],
+      "data_types": [],
+      "severity": "unverified",
+      "summary": "Automatically discovered candidate pending human verification: Announcing the 2027 CSO Hall of Fame honorees",
+      "details": "This entry was discovered by the automated pipeline via https://www.csoonline.com/feed/ and matched the keyword(s) Equifax, Verizon. It has not been independently verified and should be checked against the source link before being treated as a confirmed breach.",
+      "sources": [
+        "https://www.csoonline.com/article/568125/cso-hall-of-fame-honorees.html"
+      ],
+      "affected_regions": [],
+      "verification_type": "unverified_automated",
+      "added_by": "automated-pipeline",
+      "discovered_at": "2026-12-08T17:30:47.415440+00:00"
+    },
+    {
+      "id": "iproov-adds-verified-human-approval-for-high-risk-ai-agent-actions",
+      "title": "iProov adds verified human approval for high-risk AI agent actions",
+      "date": "2026-12-08",
+      "companies": [
+        "iproov"
+      ],
+      "data_types": [],
+      "severity": "unverified",
+      "summary": "Automatically discovered candidate pending human verification: iProov adds verified human approval for high-risk AI agent actions",
+      "details": "This entry was discovered by the automated pipeline via https://www.helpnetsecurity.com/feed/ and matched the keyword(s) iProov. It has not been independently verified and should be checked against the source link before being treated as a confirmed breach.",
+      "sources": [
+        "https://www.helpnetsecurity.com/2026/12/08/iproov-workforce-for-agentic-ai/"
+      ],
+      "affected_regions": [],
+      "verification_type": "unverified_automated",
+      "added_by": "automated-pipeline",
+      "discovered_at": "2026-12-08T17:30:47.946756+00:00"
     }
   ]
 }

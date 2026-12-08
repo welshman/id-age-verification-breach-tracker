@@ -1,0 +1,57 @@
+{
+  "applied": [
+    {
+      "candidate_id": "cso-awards-2027-winners-celebrating-world-class-security-strategies",
+      "created_breach_id": "cso-awards-2027-winners-celebrating-world-class-security-strategies",
+      "source": "https://www.csoonline.com/article/570667/cso-awards-showcase-world-class-security-strategies.html"
+    },
+    {
+      "candidate_id": "announcing-the-2027-cso-hall-of-fame-honorees",
+      "created_breach_id": "announcing-the-2027-cso-hall-of-fame-honorees",
+      "source": "https://www.csoonline.com/article/568125/cso-hall-of-fame-honorees.html"
+    },
+    {
+      "candidate_id": "iproov-adds-verified-human-approval-for-high-risk-ai-agent-actions",
+      "created_breach_id": "iproov-adds-verified-human-approval-for-high-risk-ai-agent-actions",
+      "source": "https://www.helpnetsecurity.com/2026/12/08/iproov-workforce-for-agentic-ai/"
+    }
+  ],
+  "created_companies": [],
+  "original_candidates": [
+    {
+      "type": "rss_candidate",
+      "suggested_id": "cso-awards-2027-winners-celebrating-world-class-security-strategies",
+      "title": "CSO Awards 2027 winners: Celebrating world-class security strategies",
+      "source_url": "https://www.csoonline.com/article/570667/cso-awards-showcase-world-class-security-strategies.html",
+      "feed": "https://www.csoonline.com/feed/",
+      "matched_keywords": [
+        "ID.me",
+        "Verizon"
+      ],
+      "discovered_at": "2026-12-08T17:30:47.400626+00:00"
+    },
+    {
+      "type": "rss_candidate",
+      "suggested_id": "announcing-the-2027-cso-hall-of-fame-honorees",
+      "title": "Announcing the 2027 CSO Hall of Fame honorees",
+      "source_url": "https://www.csoonline.com/article/568125/cso-hall-of-fame-honorees.html",
+      "feed": "https://www.csoonline.com/feed/",
+      "matched_keywords": [
+        "Equifax",
+        "Verizon"
+      ],
+      "discovered_at": "2026-12-08T17:30:47.415440+00:00"
+    },
+    {
+      "type": "rss_candidate",
+      "suggested_id": "iproov-adds-verified-human-approval-for-high-risk-ai-agent-actions",
+      "title": "iProov adds verified human approval for high-risk AI agent actions",
+      "source_url": "https://www.helpnetsecurity.com/2026/12/08/iproov-workforce-for-agentic-ai/",
+      "feed": "https://www.helpnetsecurity.com/feed/",
+      "matched_keywords": [
+        "iProov"
+      ],
+      "discovered_at": "2026-12-08T17:30:47.946756+00:00"
+    }
+  ]
+}
