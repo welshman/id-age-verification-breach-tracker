@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-18",
   "breaches": [
     {
       "id": "au10tix-2024-credential-exposure",
@@ -2921,6 +2921,25 @@
       "verification_type": "unverified_automated",
       "added_by": "automated-pipeline",
       "discovered_at": "2026-12-08T17:30:47.946756+00:00"
+    },
+    {
+      "id": "persona-introduces-spoken-authorization-to-defend-against-phishing-and-injection",
+      "title": "Persona introduces spoken authorization to defend against phishing and injection attacks",
+      "date": "2026-12-18",
+      "companies": [
+        "persona"
+      ],
+      "data_types": [],
+      "severity": "unverified",
+      "summary": "Automatically discovered candidate pending human verification: Persona introduces spoken authorization to defend against phishing and injection attacks",
+      "details": "This entry was discovered by the automated pipeline via https://www.helpnetsecurity.com/feed/ and matched the keyword(s) Persona. It has not been independently verified and should be checked against the source link before being treated as a confirmed breach.",
+      "sources": [
+        "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/"
+      ],
+      "affected_regions": [],
+      "verification_type": "unverified_automated",
+      "added_by": "automated-pipeline",
+      "discovered_at": "2026-12-18T11:51:10.627697+00:00"
     }
   ]
 }
