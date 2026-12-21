@@ -1,0 +1,23 @@
+{
+  "applied": [
+    {
+      "candidate_id": "fbi-exposes-north-korea-linked-fake-blockchain-firm-linked-to-6-3-billion-binanc",
+      "created_breach_id": "fbi-exposes-north-korea-linked-fake-blockchain-firm-linked-to-6-3-billion-binanc",
+      "source": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
+    }
+  ],
+  "created_companies": [],
+  "original_candidates": [
+    {
+      "type": "rss_candidate",
+      "suggested_id": "fbi-exposes-north-korea-linked-fake-blockchain-firm-linked-to-6-3-billion-binanc",
+      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+      "source_url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+      "feed": "https://feeds.feedburner.com/TheHackersNews",
+      "matched_keywords": [
+        "Binance"
+      ],
+      "discovered_at": "2026-12-21T13:57:13.701460+00:00"
+    }
+  ]
+}
