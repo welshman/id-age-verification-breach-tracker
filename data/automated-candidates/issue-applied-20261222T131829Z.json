@@ -1,0 +1,40 @@
+{
+  "applied": [
+    {
+      "candidate_id": "coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info",
+      "created_breach_id": "coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info",
+      "source": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+    },
+    {
+      "candidate_id": "approving-ai-requests-all-day-the-fix-is-fewer-approvals-not-more-attention",
+      "created_breach_id": "approving-ai-requests-all-day-the-fix-is-fewer-approvals-not-more-attention",
+      "source": "https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/"
+    }
+  ],
+  "created_companies": [],
+  "original_candidates": [
+    {
+      "type": "rss_candidate",
+      "suggested_id": "coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info",
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "source_url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "matched_keywords": [
+        "AU10TIX",
+        "Coinbase"
+      ],
+      "discovered_at": "2026-12-22T13:17:50.180372+00:00"
+    },
+    {
+      "type": "rss_candidate",
+      "suggested_id": "approving-ai-requests-all-day-the-fix-is-fewer-approvals-not-more-attention",
+      "title": "Approving AI requests all day? The fix is fewer approvals, not more attention",
+      "source_url": "https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/",
+      "feed": "https://www.helpnetsecurity.com/feed/",
+      "matched_keywords": [
+        "Incode"
+      ],
+      "discovered_at": "2026-12-22T13:17:55.434741+00:00"
+    }
+  ]
+}
