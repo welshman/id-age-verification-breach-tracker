@@ -1,0 +1,23 @@
+{
+  "applied": [
+    {
+      "candidate_id": "hackers-exploit-coinbase-deposit-processing-bug-to-steal-corporate-funds",
+      "created_breach_id": "hackers-exploit-coinbase-deposit-processing-bug-to-steal-corporate-funds",
+      "source": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    }
+  ],
+  "created_companies": [],
+  "original_candidates": [
+    {
+      "type": "rss_candidate",
+      "suggested_id": "hackers-exploit-coinbase-deposit-processing-bug-to-steal-corporate-funds",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "feed": "https://feeds.feedburner.com/TheHackersNews",
+      "matched_keywords": [
+        "Coinbase"
+      ],
+      "discovered_at": "2026-12-26T12:14:06.757694+00:00"
+    }
+  ]
+}
