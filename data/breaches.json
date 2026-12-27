@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "breaches": [
     {
       "id": "au10tix-2024-credential-exposure",
@@ -3017,6 +3017,25 @@
       "verification_type": "unverified_automated",
       "added_by": "automated-pipeline",
       "discovered_at": "2026-12-26T12:14:06.757694+00:00"
+    },
+    {
+      "id": "coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "date": "2026-12-27",
+      "companies": [
+        "coinbase"
+      ],
+      "data_types": [],
+      "severity": "unverified",
+      "summary": "Automatically discovered candidate pending human verification: Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "details": "This entry was discovered by the automated pipeline via https://www.bleepingcomputer.com/feed/ and matched the keyword(s) Coinbase. It has not been independently verified and should be checked against the source link before being treated as a confirmed breach.",
+      "sources": [
+        "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+      ],
+      "affected_regions": [],
+      "verification_type": "unverified_automated",
+      "added_by": "automated-pipeline",
+      "discovered_at": "2026-12-27T12:28:42.032488+00:00"
     }
   ]
 }

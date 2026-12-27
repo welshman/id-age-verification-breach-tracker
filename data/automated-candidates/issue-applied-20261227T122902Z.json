@@ -1,0 +1,23 @@
+{
+  "applied": [
+    {
+      "candidate_id": "coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
+      "created_breach_id": "coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
+      "source": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+    }
+  ],
+  "created_companies": [],
+  "original_candidates": [
+    {
+      "type": "rss_candidate",
+      "suggested_id": "coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "source_url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "matched_keywords": [
+        "Coinbase"
+      ],
+      "discovered_at": "2026-12-27T12:28:42.032488+00:00"
+    }
+  ]
+}
