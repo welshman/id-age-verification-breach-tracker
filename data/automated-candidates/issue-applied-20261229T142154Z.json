@@ -1,0 +1,23 @@
+{
+  "applied": [
+    {
+      "candidate_id": "recap-iphone-0-day-halo2shell-uncensored-ai-models-w3c-breach-coinbase-exploit-a",
+      "created_breach_id": "recap-iphone-0-day-halo2shell-uncensored-ai-models-w3c-breach-coinbase-exploit-a",
+      "source": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
+    }
+  ],
+  "created_companies": [],
+  "original_candidates": [
+    {
+      "type": "rss_candidate",
+      "suggested_id": "recap-iphone-0-day-halo2shell-uncensored-ai-models-w3c-breach-coinbase-exploit-a",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+      "source_url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "feed": "https://feeds.feedburner.com/TheHackersNews",
+      "matched_keywords": [
+        "Coinbase"
+      ],
+      "discovered_at": "2026-12-29T14:21:23.290790+00:00"
+    }
+  ]
+}
