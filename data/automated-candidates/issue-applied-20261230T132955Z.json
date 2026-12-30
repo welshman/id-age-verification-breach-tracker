@@ -1,0 +1,23 @@
+{
+  "applied": [
+    {
+      "candidate_id": "coinbase-says-christmas-day-hack-didn-t-affect-customer-funds",
+      "created_breach_id": "coinbase-says-christmas-day-hack-didn-t-affect-customer-funds",
+      "source": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
+    }
+  ],
+  "created_companies": [],
+  "original_candidates": [
+    {
+      "type": "rss_candidate",
+      "suggested_id": "coinbase-says-christmas-day-hack-didn-t-affect-customer-funds",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "source_url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "matched_keywords": [
+        "Coinbase"
+      ],
+      "discovered_at": "2026-12-30T13:29:34.842347+00:00"
+    }
+  ]
+}
